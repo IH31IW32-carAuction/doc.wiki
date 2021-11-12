@@ -1,1 +1,9 @@
-Welcome to the doc wiki!
+- [IH31・IW32ケーススタディー2021](https://github.com/IH31IW32-carAuction/car-auction/wiki/IH31%E3%83%BBIW32%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3%E3%83%BC2021)
+  - [システム化の背景](https://github.com/IH31IW32-carAuction/car-auction/wiki/IH31%E3%83%BBIW32%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3%E3%83%BC2021#%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%8C%96%E3%81%AE%E8%83%8C%E6%99%AF)
+- [現行業務内容](https://github.com/IH31IW32-carAuction/car-auction/wiki/%E7%8F%BE%E8%A1%8C%E6%A5%AD%E5%8B%99%E5%86%85%E5%AE%B9)
+  - [概要](https://github.com/IH31IW32-carAuction/car-auction/wiki/%E7%8F%BE%E8%A1%8C%E6%A5%AD%E5%8B%99%E5%86%85%E5%AE%B9#%E6%A6%82%E8%A6%81)
+  - [業務業務の主な流れ](https://github.com/IH31IW32-carAuction/car-auction/wiki/%E7%8F%BE%E8%A1%8C%E6%A5%AD%E5%8B%99%E5%86%85%E5%AE%B9#%E6%A5%AD%E5%8B%99%E6%A5%AD%E5%8B%99%E3%81%AE%E4%B8%BB%E3%81%AA%E6%B5%81%E3%82%8C)
+  - [現状販売業務の流れ（詳細）](https://github.com/IH31IW32-carAuction/car-auction/wiki/%E7%8F%BE%E8%A1%8C%E6%A5%AD%E5%8B%99%E5%86%85%E5%AE%B9#%E7%8F%BE%E7%8A%B6%E8%B2%A9%E5%A3%B2%E6%A5%AD%E5%8B%99%E3%81%AE%E6%B5%81%E3%82%8C%E8%A9%B3%E7%B4%B0)
+  - [提出書類](https://github.com/IH31IW32-carAuction/car-auction/wiki/%E7%8F%BE%E8%A1%8C%E6%A5%AD%E5%8B%99%E5%86%85%E5%AE%B9#%E6%8F%90%E5%87%BA%E6%9B%B8%E9%A1%9E)
+  - [陸送費用](https://github.com/IH31IW32-carAuction/car-auction/wiki/%E7%8F%BE%E8%A1%8C%E6%A5%AD%E5%8B%99%E5%86%85%E5%AE%B9#%E9%99%B8%E9%80%81%E8%B2%BB%E7%94%A8)
+- 
